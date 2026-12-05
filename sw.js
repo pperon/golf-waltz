@@ -1,5 +1,5 @@
 // Golf Waltz service worker — offline app shell
-const CACHE = 'golf-waltz-v4.0';
+const CACHE = 'golf-waltz-v4.1';
 const ASSETS = [
   './',
   './index.html',
